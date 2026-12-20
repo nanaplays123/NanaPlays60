@@ -55,3 +55,23 @@ footer{position:relative;border-top:1px solid #c084fc22}
 .back-top{position:absolute;right:0;top:22px}
 @media(max-width:700px){.main-nav{gap:12px;margin-right:12px}.main-nav a{font-size:8px}.section-top{display:block}.section-top>p{margin-top:18px}.steps{grid-template-columns:1fr}.final-cta{align-items:flex-start;flex-direction:column}}
 @media(max-width:480px){.main-nav{display:none}.profile{padding:45px 0 58px}.hero-actions{flex-direction:column;gap:16px}.service-grid{grid-template-columns:1fr}.service-card{min-height:155px}.services,.process{padding-top:48px;margin-bottom:55px}.final-cta{padding:24px}}
+
+/* Softer visual finish */
+.scene{filter:grayscale(.25) brightness(.42) contrast(.92) sepia(.12) hue-rotate(225deg);transform:scale(1.12)}
+.vignette{background:radial-gradient(ellipse at 50% 42%,rgba(92,45,135,.25),rgba(8,4,16,.72) 82%),linear-gradient(180deg,#160a24aa,transparent 28%,#0b061366 72%,#0b0613)}
+.grain{opacity:.035}
+.topline,.services,.process{border-color:#c084fc20}
+.avatar-wrap{border-color:#c9a0f0;box-shadow:0 0 24px #a855f733,0 0 55px #7e22ce20}
+.profile h1{letter-spacing:-2.5px;text-shadow:0 2px 24px #160a24}
+.bio,.section-top>p,.steps p,.service-card>span:not(.service-number){color:#d4c9df}
+.hire{box-shadow:0 6px 26px #9333ea38;border-radius:7px}
+.service-card,.steps article,.final-cta{border-color:#b68bd52b;border-radius:12px;background:linear-gradient(145deg,rgba(54,31,76,.48),rgba(20,12,29,.62));box-shadow:0 8px 28px #05020b22}
+.service-card{backdrop-filter:blur(14px);transition:transform .4s ease,border-color .4s ease,background .4s ease,box-shadow .4s ease}
+.service-card:hover{transform:translateY(-3px);border-color:#c084fc77;background:linear-gradient(145deg,rgba(75,43,105,.56),rgba(25,14,37,.72));box-shadow:0 12px 32px #7e22ce20}
+.steps article{backdrop-filter:blur(12px)}
+.final-cta{background:linear-gradient(110deg,rgba(68,34,94,.55),rgba(20,11,30,.62));backdrop-filter:blur(14px)}
+dialog{border-radius:14px;box-shadow:0 20px 80px #0009}
+input,select,textarea{border-radius:7px;background:#1b1324;border-color:#59436b}
+.send{border-radius:7px}
+.reveal{transform:translateY(14px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+::selection{background:#a855f766;color:#fff}
