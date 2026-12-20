@@ -23,6 +23,7 @@ if (!token) {
 
 const client = new Client({ intents: [GatewayIntentBits.Guilds] });
 const settingsPath = path.join(__dirname, "custom-messages.json");
+const ALLOWED_CUSTOMIZERS = new Set(["1547123335933206571", "1510679439284113569"]);
 
 function readSettings() {
   try {
@@ -39,7 +40,6 @@ function saveSettings(settings) {
 const customizeCommand = new SlashCommandBuilder()
   .setName("customize")
   .setDescription("Create or update a custom bot message in a channel")
-  .setDefaultMemberPermissions(PermissionFlagsBits.Administrator)
   .setDMPermission(false)
   .addChannelOption(option =>
     option
@@ -96,8 +96,8 @@ client.once("ready", async () => {
 client.on("interactionCreate", async interaction => {
   if (!interaction.isChatInputCommand() || interaction.commandName !== "customize") return;
 
-  if (!interaction.memberPermissions?.has(PermissionFlagsBits.Administrator)) {
-    return interaction.reply({ content: "Only server administrators can use this command.", ephemeral: true });
+  if (!ALLOWED_CUSTOMIZERS.has(interaction.user.id)) {
+    return interaction.reply({ content: "You are not allowed to use this editor.", ephemeral: true });
   }
 
   const channel = interaction.options.getChannel("channel", true);
