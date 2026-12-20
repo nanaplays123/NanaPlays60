@@ -1,0 +1,10 @@
+{
+  "name": "nanaplays60-order-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Always-online presence process for the NanaPlays60 website order bot.",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "discord.js": "^14.19.3" }
+}
