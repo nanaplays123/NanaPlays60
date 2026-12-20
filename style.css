@@ -26,3 +26,15 @@ dialog{width:min(450px,calc(100% - 28px));padding:32px;border:1px solid rgba(191
 .selection-clear{border:0;background:transparent;color:#b9a9c9;font:600 8px 'Space Grotesk';letter-spacing:1px;cursor:pointer;padding:10px 4px}
 .selection-clear:hover{color:#fff}
 @media(max-width:520px){.selection-bar{bottom:12px;gap:10px;padding:11px 12px}.selection-label{max-width:135px;font-size:10px}.selection-continue{padding:12px 13px}.selection-clear{font-size:7px}}
+
+/* Strong, unmistakable selected state for service buttons */
+.service-card.selected{
+  background:linear-gradient(135deg,rgba(145,75,211,.92),rgba(72,35,112,.96))!important;
+  border:2px solid #d5a8ff!important;
+  box-shadow:0 0 0 3px rgba(182,108,255,.16),0 12px 38px rgba(114,57,176,.35),inset 0 0 30px rgba(255,255,255,.08)!important;
+  transform:translateY(-4px);
+}
+.service-card.selected strong,.service-card.selected>span:not(.service-number),.service-card.selected b,.service-card.selected .service-number{color:#fff!important}
+.service-card.selected b{font-size:0}
+.service-card.selected b:after{content:"✓ SELECTED";font-size:9px;color:#fff}
+.service-card.selected:after{content:"✓";background:#fff;color:#7132b7;box-shadow:0 0 18px rgba(255,255,255,.55)}
