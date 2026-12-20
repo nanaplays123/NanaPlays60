@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080b0c" />
+  <meta name="description" content="NanaPlays60 — developer, creator, and builder of digital experiences." />
+  <title>NanaPlays60 — Developer & Creator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background" aria-hidden="true">
+    <div class="bg-slide active"></div><div class="bg-slide"></div><div class="bg-slide"></div>
+    <div class="shade"></div>
+  </div>
+
+  <main class="page">
+    <nav class="topbar">
+      <a class="wordmark" href="#" aria-label="NanaPlays60 home">NP<span>60</span></a>
+      <div class="nav-right"><span class="availability"><i></i> OPEN TO PROJECTS</span><a href="#contact" class="nav-contact">Contact <span>↗</span></a></div>
+    </nav>
+
+    <section class="hero">
+      <div class="eyebrow"><span class="line"></span> DEVELOPER · BUILDER · CREATOR</div>
+      <h1>Turning ideas<br>into <em>reality.</em></h1>
+      <p class="intro">I'm <strong>NanaPlays60</strong> — I build Minecraft servers, Discord bots, communities, websites and digital projects. I turn ideas into things people can actually use.</p>
+
+      <div class="actions">
+        <a class="primary-btn" href="#contact">Start a project <span>↗</span></a>
+        <a class="text-btn" href="#work">Explore what I do <span>↓</span></a>
+      </div>
+
+      <div class="socials" aria-label="Social links">
+        <a href="https://youtube.com/" target="_blank" rel="noreferrer">YouTube <span>↗</span></a>
+        <a href="https://discord.com/" target="_blank" rel="noreferrer">Discord <span>↗</span></a>
+        <a href="mailto:hello@example.com">Email <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="bottom-content" id="work">
+      <div class="section-kicker">WHAT I DO</div>
+      <div class="services">
+        <article><span>01</span><h2>Minecraft<br>Servers</h2><p>Server setup, plugins, configuration and polish.</p></article>
+        <article><span>02</span><h2>Discord<br>Development</h2><p>Custom bots, server setup, tickets and automation.</p></article>
+        <article><span>03</span><h2>Websites</h2><p>Modern websites, updates, fixes and custom layouts.</p></article>
+        <article><span>04</span><h2>Creative<br>Projects</h2><p>Roblox projects, graphics, thumbnails and more.</p></article>
+      </div>
+    </section>
+
+    <footer id="contact">
+      <div><span class="section-kicker">HAVE AN IDEA?</span><h2>Let's build it.</h2></div>
+      <button class="primary-btn" id="hireBtn">Hire me <span>↗</span></button>
+      <div class="footer-note">© <span id="year"></span> NanaPlays60 · Built with purpose.</div>
+    </footer>
+  </main>
+
+  <div class="dots" aria-label="Background image controls">
+    <button class="dot active" aria-label="Show background 1"></button>
+    <button class="dot" aria-label="Show background 2"></button>
+    <button class="dot" aria-label="Show background 3"></button>
+  </div>
+
+  <dialog id="hireDialog">
+    <form id="hireForm">
+      <button type="button" class="close" id="closeDialog" aria-label="Close">×</button>
+      <span class="section-kicker">PROJECT REQUEST</span>
+      <h2>Tell me what<br>you're building.</h2>
+      <label>Your name<input name="name" required placeholder="Your name"></label>
+      <label>Discord username<input name="discord" placeholder="username"></label>
+      <label>What do you need?
+        <select name="service" required>
+          <option value="">Choose a service</option>
+          <option>Website development</option><option>Minecraft server setup</option>
+          <option>Discord server setup</option><option>Discord bot development</option>
+          <option>Roblox game development</option><option>Website fixing / editing</option>
+          <option>Graphics / thumbnails</option><option>Other</option>
+        </select>
+      </label>
+      <label>Project details<textarea name="details" required rows="4" placeholder="Tell me about your idea..."></textarea></label>
+      <button class="primary-btn submit-btn" type="submit">Send project request <span>↗</span></button>
+      <p class="form-hint">This opens your email app with the project details ready to send.</p>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
